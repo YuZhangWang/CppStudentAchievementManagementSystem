@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/37StudentAchievementManagementSystem` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStudentAchievementManagementSystem`](https://github.com/YuZhangWang/CppStudentAchievementManagementSystem) |
-| 配套博客 | [Student Achievement Management System](https://yuzhang.wang/project-cpp-student-achievement-management-system/) |
+| 配套博客 | [Student Achievement Management System](https://yuzhang.wang/244-cpp-student-achievement-management-system/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Course::Print()
 
 ## 相关文章
 
-- 博客文章：[Student Achievement Management System](https://yuzhang.wang/project-cpp-student-achievement-management-system/)
+- 博客文章：[Student Achievement Management System](https://yuzhang.wang/244-cpp-student-achievement-management-system/)
 - GitHub 仓库：[CppStudentAchievementManagementSystem](https://github.com/YuZhangWang/CppStudentAchievementManagementSystem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
